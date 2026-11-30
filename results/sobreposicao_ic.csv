@@ -1,0 +1,4 @@
+par,sobrepoe
+QuickSort Recursivo x QuickSort Iterativo,True
+QuickSort Recursivo x MergeSort,False
+QuickSort Iterativo x MergeSort,False
